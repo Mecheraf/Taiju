@@ -1,0 +1,56 @@
+//
+//  Localizable.strings
+//  Taiju
+//
+//  Created by Alan Mecheraf on 30/07/2025.
+//
+
+// Navigation
+"main" = "Main";
+"graph" = "Graph";
+"table" = "History";
+"settings" = "Settings";
+
+// Main Screen
+"enterWeight" = "Enter weight";
+"currentWeight" = "Current weight";
+"goalWeight" = "Goal";
+"startWeight" = "Start"; 
+
+
+// Profile
+"editProfile" = "Edit Profile";
+"printProfile" = "Print profile";
+
+// Entry Form
+"print" = "Print";
+"save" = "Save";
+
+// Edit Profile
+"mainInfos" = "Main infos";
+"firstname" = "Firstname";
+"lastname" = "Lastname";
+"email" = "Email";
+"goalInformation" = "Goal information";
+"date" = "Date";
+
+// Graph
+"weightInfos" = "Weight infos";
+"weight" = "Weight";
+
+// Stats
+"weightTaken" = "You've take";
+"weightLost" = "You've lost";
+"TBD" = "Left";
+
+
+// Units
+"kg" = "kg";
+"g" = "g";
+"cm" = "cm";
+"inch" = "inch";
+
+// Settings
+"printUserDefault" = "Print UserDefault";
+"noBackground" = "No Background";
+

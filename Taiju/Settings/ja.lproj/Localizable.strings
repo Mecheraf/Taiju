@@ -1,0 +1,52 @@
+//
+//  Localizable.strings
+//  Taiju
+//
+//  Created by Alan Mecheraf on 30/07/2025.
+//
+
+// Navigation
+"main" = "メイン";
+"graph" = "グラフ";
+"table" = "履歴";
+"settings" = "設定";
+
+// Main Screen
+"enterWeight" = "体重を入力";
+"currentWeight" = "現在の体重";
+"goalWeight" = "目標";
+"startWeight" = "開始";
+
+// Profile
+"editProfile" = "プロフィール編集";
+"printProfile" = "プロフィール印刷";
+
+// Entry Form
+"print" = "印刷";
+"save" = "保存";
+
+// Edit Profile
+"mainInfos" = "基本情報";
+"firstname" = "名";
+"lastname" = "姓";
+"email" = "メール";
+"goalInformation" = "目標情報";
+"date" = "日付";
+
+// Graph
+"weightInfos" = "体重情報";
+"weight" = "体重";
+
+// Stats
+"weightTaken" = "";
+"weightLost" = "";
+"TBD" = "";
+
+// Units
+"kg" = "kg";
+"g" = "g";
+"cm" = "cm";
+
+// Settings
+"printUserDefault" = "ユーザーデフォルト印刷";
+"noBackground" = "背景なし";
